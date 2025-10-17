@@ -1,0 +1,5 @@
+![check-in](ss/checkin.png)
+![check in kedua](ss/checkinebihdari1.png)
+![check out](ss/checkout.png)
+![check out tanpa check in](ss/checkoutsebelumcheckin.png)
+![reports daily](ss/reportsdaily.png)
